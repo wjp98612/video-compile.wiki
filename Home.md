@@ -1,10 +1,10 @@
 一：FFmpeg基本组成
 
-AVFormat: 包括封装和解封装,MP4、FLV、KV、TS等文件格式, 网络协议: MMS、HTTP、HTTPS、HLS(M3U8)、RTMP、RTP、TCP、UDP，包括本地的file协议
-AVCodec: 编解码格式（编码、解码）
-AVFilter: 音频、视频、字幕等滤镜处理框架 : 分为三种滤镜,音频、视频、多媒体滤镜
-FFmpeg视频图像转换计算模块swscale
-FFmpeg音频转换计算模块swresample
+   AVFormat: 包括封装和解封装,MP4、FLV、KV、TS等文件格式, 网络协议: MMS、HTTP、HTTPS、HLS(M3U8)、RTMP、RTP、TCP、UDP，包括本地的file协议
+   AVCodec: 编解码格式（编码、解码）
+   AVFilter: 音频、视频、字幕等滤镜处理框架 : 分为三种滤镜,音频、视频、多媒体滤镜
+   FFmpeg视频图像转换计算模块swscale
+   FFmpeg音频转换计算模块swresample
 二：FFmepeg常用工具
 
 ffmpeg常用命令: 主要用于音视频的编解码
